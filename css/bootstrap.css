@@ -1,0 +1,214 @@
+:root {
+    --dark-color: #0f172a;
+    --green-color: #0d9488;
+    --red-color: #f97316;
+    --yellow-color: #38bdf8;
+    --section-color: #f8fafc;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    color: #1e293b;
+}
+.main-btn {
+    background-color: var(--red-color);
+    color: #ffffff;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.main-btn:hover {
+    background-color: #ea580c;
+    color: #ffffff;
+}
+.main-heading::after {
+    content: "";
+    position: absolute;
+    background-color: var(--green-color);
+    width: 120px;
+    height: 3px;
+    border-radius: 3px;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+/* Start Navbar */
+.navbar {
+    background-color: var(--dark-color);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.15);
+}
+.navbar .navbar-nav .nav-link {
+    color: #cbd5e1;
+    transition: 0.2s;
+}
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link:hover {
+    color: var(--yellow-color);
+}
+.navbar .search {
+    border-left: 1px solid var(--green-color);
+}
+.navbar .search svg {
+    color: var(--yellow-color);
+}
+.navbar .navbar-toggler {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.4);
+}
+.navbar .navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar .navbar-toggler[aria-expanded="true"] {
+    border-color: var(--yellow-color);
+}
+/* End Navbar */
+
+/* Start Landing */
+.landing {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    min-height: calc(100vh - 72px);
+}
+/* End Landing */
+
+/* Start Features */
+.features .icons {
+    height: 200px;
+}
+.features .icons svg {
+    left: 50%;
+    transform: translateX(-50%);
+}
+.features .icons svg.number {
+    font-size: 12rem;
+    color: #e2e8f0;
+}
+.features .icons svg.icon {
+    color: var(--green-color);
+}
+.features .feat h4 {
+    color: var(--dark-color);
+    font-weight: 700;
+}
+/* End Features */
+
+/* Start Our Work */
+.our-work {
+    background-color: var(--section-color);
+}
+.our-work ul li {
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.our-work ul .active {
+    background-color: var(--red-color);
+    color: #ffffff;
+}
+.our-work ul li:not(.active):hover {
+    color: var(--red-color);
+}
+.our-work .box {
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+.our-work .box::before {
+    content: attr(data-work);
+    position: absolute;
+    background-color: rgba(15, 23, 42, 0.85);
+    width: calc(100% - 10px);
+    height: calc(100% - 10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: var(--yellow-color);
+    transition: 0.3s;
+    font-size: 1.1rem;
+    transform: translateX(calc(-100% - 5px));
+}
+.our-work .box:hover::before {
+    transform: translateX(0);
+}
+/* End Our Work */
+
+/* Start Stuff */
+.stuff .desc {
+    max-width: 500px;
+}
+/* End Stuff */
+
+/* Start Team */
+.team {
+    background-color: var(--section-color);
+}
+.team h2 {
+    color: var(--dark-color);
+}
+.team .box {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.team .box h4 {
+    background-color: var(--green-color);
+}
+/* End Team */
+
+/* Start Project */
+.project {
+    background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+}
+/* End Project */
+
+/* Start Subscribe */
+.subscribe {
+    background-color: var(--green-color);
+    color: #ffffff;
+}
+.subscribe input[type="email"] {
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.7);
+    outline: none;
+    color: #ffffff;
+}
+.subscribe input::placeholder {
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
+}
+.subscribe input[type="submit"] {
+    background-color: var(--dark-color);
+    color: #ffffff;
+    font-weight: 600;
+}
+.subscribe input[type="submit"]:hover {
+    background-color: var(--red-color);
+}
+/* End Subscribe */
+
+/* Start Footer */
+footer {
+    background-color: var(--dark-color);
+}
+footer .copyright > span {
+    color: var(--yellow-color);
+}
+footer .copyright div span {
+    color: var(--red-color);
+}
+footer .contact ul svg {
+    width: 20px;
+    height: 20px;
+}
+footer .contact ul svg.facebook {
+    background-color: #1877f2;
+}
+footer .contact ul svg.twitter {
+    background-color: #1da1f2;
+}
+footer .contact ul svg.youtube {
+    background-color: #ff0000;
+}
+footer .contact ul svg.linkedin {
+    background-color: #0a66c2;
+}
+/* End Footer */
